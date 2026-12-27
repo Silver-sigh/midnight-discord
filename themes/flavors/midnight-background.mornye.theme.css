@@ -54,7 +54,7 @@ body {
 
     /* background image options */
     --background-image: on; /* off: no background image, on: enable background image (must set url variable below) */
-    --background-image-url: url('https://refact0r.github.io/midnight-discord/assets/iceland.jpg'); /* url of the background image */
+    --background-image-url: url('https://github.com/Silver-sigh/midnight-discord/blob/master/assets/__mornye_wuthering_waves_drawn_by_modatan__b73018c6095c2bd3141b0535a936643a.jpg'); /* url of the background image */
 
     /* transparency/blur options */
     /* NOTE: TO USE TRANSPARENCY/BLUR, YOU MUST HAVE TRANSPARENT BG COLORS. FOR EXAMPLE: --bg-4: hsla(220, 15%, 10%, 0.7); */
